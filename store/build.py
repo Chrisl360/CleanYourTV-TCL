@@ -7,7 +7,7 @@ def run(*args, **kw):
 out=Path('work/out').resolve(); out.mkdir(parents=True,exist_ok=True)
 up=Path('work/upstream').resolve()
 run('git','clone','--depth','1','--filter=blob:none','--sparse','https://github.com/Gathin23/cleanyourtv.git',str(up))
-run('git','-C',str(up),'sparse-checkout','set','addons')
+run('git','-C',str(up),'sparse-checkout','set','addons','launcher')
 commit=sp.check_output(['git','-C',str(up),'rev-parse','HEAD'],text=True).strip()
 # Scheduled runs do not rebuild an unchanged successful feed; dispatch can retry or force a fresh release.
 if os.getenv('GITHUB_EVENT_NAME')=='schedule':
