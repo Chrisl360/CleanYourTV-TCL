@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "community-cinematic-sunset",
+      "folder": "cinematic-sunset",
+      "name": "Cinematic Sunset",
+      "description": "Filmischer Sonnenuntergang mit dunklem Glass-Dock. Nur die unterstützten Design-Einstellungen werden übernommen; die App-Reihenfolge bleibt erhalten.",
+      "repo": "abhishek00235/cleanyourtv",
+      "commit": "2a8cc9db19001f01dcbbef63ceb466fdd7d5ae8a",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 857,
+          "sha": "fbccb11578b8acaa2c7020388eb49d4d020ba42c"
+        },
+        {
+          "path": "screenshot.jpg",
+          "size": 113066,
+          "sha": "0ff2d4983d8dfded9bf6d50b08df8e96616314e1"
+        },
+        {
+          "path": "wallpaper.jpg",
+          "size": 165466,
+          "sha": "a4dc336a61189b92f23b43d2bf90774c7bb661d1"
+        }
+      ]
+    },
+    {
+      "id": "community-kids",
+      "folder": "kids",
+      "name": "Kids – Farbiges Design",
+      "description": "Blaues, farbiges Vier-Spalten-Design. Nur Optik, keine Kindersicherung. Vorschau zeigt das Hintergrundbild.",
+      "repo": "abhishek00235/cleanyourtv",
+      "commit": "2a8cc9db19001f01dcbbef63ceb466fdd7d5ae8a",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 197,
+          "sha": "99d82fd5407f3deeb9aecb7356e40637928f8006"
+        },
+        {
+          "path": "wallpaper.jpg",
+          "size": 150935,
+          "sha": "a312dacb7de9c3f9049809891a2bfb3ab62784a3"
+        }
+      ]
+    }
+  ]
+}
