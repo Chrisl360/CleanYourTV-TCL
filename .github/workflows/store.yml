@@ -1,0 +1,55 @@
+name: Update TCL add-on store
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: tcl-store-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Fetch and build upstream add-ons (no signing secrets)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 store/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-store
+          path: work/out/
+          if-no-files-found: error
+          retention-days: 2
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/download-artifact@v4
+        with:
+          name: unsigned-store
+          path: incoming
+      - name: Sign, verify and publish successful catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STORE_KEY_B64: ${{ secrets.STORE_KEY_B64 }}
+          STORE_KEY_PASSWORD: ${{ secrets.STORE_KEY_PASSWORD }}
+        run: python3 store/publish.py

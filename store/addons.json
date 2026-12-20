@@ -1,0 +1,346 @@
+[
+  {
+    "pkg": "io.github.maxhayim.adblocking",
+    "name": "Ad Blocking",
+    "slug": "ad-blocking",
+    "dream": false,
+    "category": "network",
+    "description": "Verbindet deinen TV mit Pi-hole oder AdGuard Home. Zeigt den Status der Werbe- und DNS-Filterung."
+  },
+  {
+    "pkg": "io.github.maxhayim.airplaystatus",
+    "name": "Airplay Status",
+    "slug": "airplay-status",
+    "dream": false,
+    "category": "network",
+    "description": "Zeigt AirPlay-bezogene Informationen und Verfügbarkeit im lokalen Netzwerk."
+  },
+  {
+    "pkg": "com.gathin.btconnect",
+    "name": "Bluetooth Connect",
+    "slug": "bluetooth-connect",
+    "dream": false,
+    "category": "media",
+    "description": "Öffnet eine Übersicht zum Verbinden und Verwalten von Bluetooth-Geräten."
+  },
+  {
+    "pkg": "io.github.justinnewman.bluetoothtoggle",
+    "name": "Bluetooth Toggle",
+    "slug": "bluetooth-toggle",
+    "dream": false,
+    "category": "media",
+    "description": "Ein direkter Bluetooth-Schalter für den Startbildschirm."
+  },
+  {
+    "pkg": "io.github.maxhayim.brightness",
+    "name": "Brightness",
+    "slug": "brightness",
+    "dream": false,
+    "category": "tools",
+    "description": "Regelt die Helligkeit und bietet einen Nachtmodus. Je nach TV gelten unterschiedliche technische Grenzen."
+  },
+  {
+    "pkg": "com.lionlev.tv.capacity",
+    "name": "Capacity Stats",
+    "slug": "capacity-stats",
+    "dream": false,
+    "category": "tools",
+    "description": "Zeigt den verfügbaren Arbeitsspeicher und internen Speicher des Fernsehers."
+  },
+  {
+    "pkg": "io.github.dennisoleary.digitalrain",
+    "name": "Digital Rain",
+    "slug": "digital-rain",
+    "dream": true,
+    "category": "dreams",
+    "description": "Animierter Bildschirmschoner mit fallenden leuchtenden Zeichen im digitalen Matrix-Stil."
+  },
+  {
+    "pkg": "io.github.maxhayim.filescard",
+    "name": "Files Card",
+    "slug": "files-card",
+    "dream": false,
+    "category": "tools",
+    "description": "Schneller Zugriff auf Dateien und einen Dateimanager vom Startbildschirm."
+  },
+  {
+    "pkg": "io.github.shiruiliu.floatingclock",
+    "name": "Floating Clock",
+    "slug": "floating-clock",
+    "dream": true,
+    "category": "dreams",
+    "description": "Zeigt eine schwebende Uhr auf dem Fernseher."
+  },
+  {
+    "pkg": "io.github.cleanyourtv.flock",
+    "name": "Flock",
+    "slug": "flock",
+    "dream": false,
+    "category": "fun",
+    "description": "Animierter Bildschirmschoner mit einem sich bewegenden Schwarm."
+  },
+  {
+    "pkg": "io.github.nickld.frigateglance",
+    "name": "Frigate Glance",
+    "slug": "frigate-glance",
+    "dream": false,
+    "category": "network",
+    "description": "Zeigt Kamerabilder oder Informationen aus deinem Frigate-System."
+  },
+  {
+    "pkg": "io.github.justinnewman.gameday",
+    "name": "Game Day",
+    "slug": "game-day",
+    "dream": false,
+    "category": "info",
+    "description": "Zeigt Sporttermine und anstehende Spiele."
+  },
+  {
+    "pkg": "com.gathin.haunted",
+    "name": "Haunted",
+    "slug": "haunted",
+    "dream": true,
+    "category": "dreams",
+    "description": "Animierte Halloween-Szenen als Bildschirmschoner."
+  },
+  {
+    "pkg": "io.github.maxhayim.headphones",
+    "name": "Headphones",
+    "slug": "headphones",
+    "dream": false,
+    "category": "media",
+    "description": "Praktischer Zugriff auf Bluetooth-Kopfhörer und deren Verbindung."
+  },
+  {
+    "pkg": "com.gathin.hindipanchang",
+    "name": "Hindi Panchang",
+    "slug": "hindi-panchang",
+    "dream": true,
+    "category": "clock",
+    "description": "Zeigt einen traditionellen Hindu-Kalender mit Hindi-Informationen."
+  },
+  {
+    "pkg": "io.github.yourvoldemort.panchang",
+    "name": "Hindu Calendar",
+    "slug": "hindu-calendar",
+    "dream": true,
+    "category": "clock",
+    "description": "Zeigt Kalenderdaten und religiöse Tage des Hindu-Kalenders."
+  },
+  {
+    "pkg": "com.lionlev.tv.jewishcalendar",
+    "name": "Jewish Calendar",
+    "slug": "jewish-calendar",
+    "dream": true,
+    "category": "clock",
+    "description": "Zeigt Daten und Feiertage des jüdischen Kalenders."
+  },
+  {
+    "pkg": "io.github.nottoobright.koipond",
+    "name": "Koi Pond",
+    "slug": "koi-pond",
+    "dream": true,
+    "category": "dreams",
+    "description": "Ein animierter Teich mit schwimmenden Koi-Fischen als Bildschirmschoner."
+  },
+  {
+    "pkg": "com.tungpv.lichvannien",
+    "name": "Lich Van Nien",
+    "slug": "lich-van-nien",
+    "dream": false,
+    "category": "clock",
+    "description": "Zeigt traditionelle vietnamesische Kalenderinformationen."
+  },
+  {
+    "pkg": "io.github.smartgenius2.neondream",
+    "name": "Neon Dream",
+    "slug": "neon-dream",
+    "dream": true,
+    "category": "dreams",
+    "description": "Animierte Neon-Szenen und Synthwave-Atmosphäre als Bildschirmschoner."
+  },
+  {
+    "pkg": "com.oneyuv.tv.nepalicalendar",
+    "name": "Nepali Calendar",
+    "slug": "nepali-calendar",
+    "dream": true,
+    "category": "clock",
+    "description": "Zeigt Daten nach dem nepalesischen Kalender."
+  },
+  {
+    "pkg": "com.gathin.newsdream",
+    "name": "News Screensaver",
+    "slug": "news-screensaver",
+    "dream": true,
+    "category": "dreams",
+    "description": "Zeigt Nachrichten aus RSS-Quellen auf dem Bildschirmschoner."
+  },
+  {
+    "pkg": "io.github.shivamsingh262.photoprints",
+    "name": "Photo Prints",
+    "slug": "photo-prints",
+    "dream": true,
+    "category": "dreams",
+    "description": "Zeigt eigene Fotos als wechselnde Fotokarten vor einem Tageszeit-Hintergrund."
+  },
+  {
+    "pkg": "com.gathin.photodream",
+    "name": "Photo Screensaver",
+    "slug": "photo-screensaver",
+    "dream": true,
+    "category": "dreams",
+    "description": "Verwendet eigene Fotos und Videos als Bildschirmschoner."
+  },
+  {
+    "pkg": "com.majnioui.tv.prayer",
+    "name": "Prayer Times",
+    "slug": "prayer-times",
+    "dream": false,
+    "category": "clock",
+    "description": "Zeigt islamische Gebetszeiten für den konfigurierten Standort."
+  },
+  {
+    "pkg": "io.github.maxhayim.quiethours",
+    "name": "Quiet Hours",
+    "slug": "quiet-hours",
+    "dream": false,
+    "category": "tools",
+    "description": "Begrenzt die Medienlautstärke zu ausgewählten Zeiten, zum Beispiel nachts."
+  },
+  {
+    "pkg": "io.github.maxhayim.remoteaccess",
+    "name": "Remote Access",
+    "slug": "remote-access",
+    "dream": false,
+    "category": "tools",
+    "description": "Zeigt, ob Netzwerk-Debugging aktiv ist, und Informationen zum Fernzugriff. Kann ADB abschalten."
+  },
+  {
+    "pkg": "com.poppy.scoreboard",
+    "name": "Scoreboard",
+    "slug": "scoreboard",
+    "dream": false,
+    "category": "tools",
+    "description": "Zeigt eine Rangliste der Nutzung von Streaming-Apps nach Starts und Wiedergabezeit. Benötigt Nutzungszugriff."
+  },
+  {
+    "pkg": "io.github.luyzfernando08.sleeptimer",
+    "name": "Sleep Timer",
+    "slug": "sleep-timer",
+    "dream": false,
+    "category": "tools",
+    "description": "Ein Timer zum zeitgesteuerten Ausführen der vorgesehenen Ausschalt- oder Ruhefunktion."
+  },
+  {
+    "pkg": "io.github.maxhayim.smarthome",
+    "name": "Smart Home",
+    "slug": "smart-home",
+    "dream": false,
+    "category": "network",
+    "description": "Zeigt und steuert unterstützte Home-Assistant-Geräte nach Konfiguration."
+  },
+  {
+    "pkg": "io.github.maxhayim.sources",
+    "name": "Sources",
+    "slug": "sources",
+    "dream": false,
+    "category": "media",
+    "description": "Bietet einen schnellen Zugriff auf die verfügbaren TV- und HDMI-Eingänge."
+  },
+  {
+    "pkg": "io.github.maxhayim.startupbranding",
+    "name": "Startup Branding",
+    "slug": "startup-branding",
+    "dream": false,
+    "category": "fun",
+    "description": "Erstellt einen eigenen Begrüßungsbildschirm mit Bild und Text. Ersetzt nicht das TCL-Bootlogo."
+  },
+  {
+    "pkg": "io.github.pbanddev.tatami",
+    "name": "Tatami",
+    "slug": "tatami",
+    "dream": true,
+    "category": "dreams",
+    "description": "Kleine gezeichnete Räume verändern langsam ihre Form und Position. Ein ruhiger Bildschirmschoner."
+  },
+  {
+    "pkg": "io.github.shaharukhs.tvinspector",
+    "name": "Tv Inspector",
+    "slug": "tv-inspector",
+    "dream": false,
+    "category": "tools",
+    "description": "Zeigt technische TV-Daten und Informationen für die Fernbedienung."
+  },
+  {
+    "pkg": "io.github.luyzfernando08.tvstatic",
+    "name": "Tv Static",
+    "slug": "tv-static",
+    "dream": false,
+    "category": "fun",
+    "description": "Simuliert beim Einschalten die Bildröhre, das Rauschen und den Einschalteffekt eines alten Fernsehers."
+  },
+  {
+    "pkg": "io.github.luyzfernando08.wakeapp",
+    "name": "Wake App",
+    "slug": "wake-app",
+    "dream": false,
+    "category": "tools",
+    "description": "Öffnet beim Aufwachen des Fernsehers eine zuvor ausgewählte App."
+  },
+  {
+    "pkg": "io.github.sumyabazar1.weather",
+    "name": "Weather",
+    "slug": "weather",
+    "dream": false,
+    "category": "info",
+    "description": "Zeigt aktuelle Wetterdaten und die Vorhersage für einen ausgewählten Ort."
+  },
+  {
+    "pkg": "io.github.tylerbuza.wintercabin",
+    "name": "Winter Cabin",
+    "slug": "winter-cabin",
+    "dream": true,
+    "category": "dreams",
+    "description": "Animierte Winterhütte mit Schnee als gemütlicher Bildschirmschoner."
+  },
+  {
+    "pkg": "io.github.savioronezero.worldclock",
+    "name": "World Clock",
+    "slug": "world-clock",
+    "dream": true,
+    "category": "clock",
+    "description": "Zeigt die Uhrzeiten an verschiedenen Orten der Welt."
+  },
+  {
+    "pkg": "io.github.maxhayim.tvhub",
+    "name": "TV Hub",
+    "slug": "tv-hub",
+    "dream": false,
+    "category": "media",
+    "description": "Organisiert Live-TV-Quellen und Playlists innerhalb einer TV-App."
+  },
+  {
+    "pkg": "dev.mpauwels.releases",
+    "name": "Releases",
+    "slug": "releases",
+    "dream": false,
+    "category": "media",
+    "description": "Zeigt anstehende Filme und Serien aus entsprechend eingerichteten Sonarr- und Radarr-Diensten."
+  },
+  {
+    "pkg": "com.gathin.overhead",
+    "name": "Overhead – Flugradar",
+    "slug": "overhead",
+    "dream": true,
+    "category": "info",
+    "description": "Zeigt Flugzeuge in der Umgebung und eine Flugradar-Ansicht anhand verfügbarer Flugverkehrsdaten."
+  },
+  {
+    "pkg": "com.jainpanchang.tv",
+    "name": "Jain Panchang",
+    "slug": "jain-panchang",
+    "dream": false,
+    "category": "clock",
+    "description": "Zeigt Kalenderinformationen aus der Jain-Tradition."
+  }
+]
